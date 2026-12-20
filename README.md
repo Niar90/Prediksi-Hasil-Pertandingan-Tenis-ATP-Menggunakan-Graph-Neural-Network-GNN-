@@ -14,7 +14,7 @@ Siti Aisyah Febriyanti	24031554158
 Proyek ini memprediksi pemenang pertandingan tenis ATP dengan Graph Neural Network (Heterogeneous GraphSAGE), memakai pendekatan Link Prediction (apakah pemain A mengalahkan pemain B?). Tujuan utamanya menguji apakah hubungan antara pemain, turnamen, dan negara dalam bentuk graf membantu dibanding metode yang hanya memakai peringkat (ranking ATP, Elo, Logistic Regression).
 
 ## Dataset
-Sumber: hasil pertandingan ATP karya Jeff Sackmann / Tennis Abstract (lisensi CC BY-NC-SA 4.0), diambil dari mirror HuggingFace Aneeshers/tennis-sackmann-archive (folder atp/).
+Sumber: hasil pertandingan ATP karya Jeff Sackmann / Tennis Abstract (lisensi CC BY-NC-SA 4.0), diambil dari mirror HuggingFace Aneeshers/tennis-sackmann-archive (folder atp/). https://huggingface.co/datasets/Aneeshers/tennis-sackmann-archive
 
 Isi: 2015-2025, 30.616 pertandingan, 50 kolom, 1.273 pemain.
 Data tidak disimpan di repositori ini; notebook mengunduhnya otomatis.
